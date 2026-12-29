@@ -1,0 +1,17 @@
+{
+  "name": "adm",
+  "owner": {
+    "name": "adm"
+  },
+  "metadata": {
+    "description": "Official adm (Agent Domain Model) plugin for automatic session context injection and workspace adoption."
+  },
+  "plugins": [
+    {
+      "name": "adm",
+      "source": "./",
+      "description": "Injects adm prompt and adm brief at session start when .adm/model.adm is present, and provides the adopt-adm workspace adoption skill.",
+      "version": "0.1.0"
+    }
+  ]
+}

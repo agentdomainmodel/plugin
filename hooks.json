@@ -1,0 +1,10 @@
+{
+  "adm-session-start": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 ./scripts/session-start.py --host antigravity"
+      }
+    ]
+  }
+}

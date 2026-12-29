@@ -1,0 +1,25 @@
+{
+  "name": "adm",
+  "version": "0.1.0",
+  "description": "Injects adm prompt and adm brief at session start when .adm/model.adm is present, and provides the adopt-adm workspace adoption skill.",
+  "author": {
+    "name": "adm",
+    "url": "https://agentdomainmodel.io"
+  },
+  "homepage": "https://agentdomainmodel.io",
+  "repository": "https://github.com/agentdomainmodel/plugin",
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/scripts/session-start.py\" --host claude"
+          }
+        ]
+      }
+    ]
+  }
+}
